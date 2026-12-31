@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3171549882C7483EE3635C96 /* Ads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6F9AA38B3087B545A623EF /* Ads.swift */; };
+		278D457CEA7DE745C70A2E59 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3EDF9E5FF0C50BB257F9C41 /* AppModel.swift */; };
+		AA9408B1DB654288F9997ECA /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA400C0CB9AC8376CF33640 /* CameraView.swift */; };
+		B897A894D2D0A66A569E021B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B35D6CAE6F452A26DCBD4B92 /* ContentView.swift */; };
+		33BCF45180963BF76D9CC343 /* ExifFov.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF65E985A9280535BA4F59CE /* ExifFov.swift */; };
+		208C87BE4A93024E4A0802F7 /* Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = D119568A5220374933092F00 /* Logic.swift */; };
+		05109027DA804BF6F0DDED25 /* MarkerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73CB1354AFB335F5A0CD7CB9 /* MarkerView.swift */; };
+		3454EC978B8B29D77E4C091F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2FB10A75E45BE50DB6630DE /* Models.swift */; };
+		CCFB1E581B5F113171468ECB /* PhotoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E637D271FD2F6E7DC784E801 /* PhotoStore.swift */; };
+		CE8D00D6568F043E78A1ABA8 /* PinRangeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A86A26FBFBC9C8E18A1244 /* PinRangeApp.swift */; };
+		19F2B4C0099AE5810F33454A /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30FE0814957854C250BCE3D7 /* Strings.swift */; };
+		224D7F9B93256D2AC4B1DE32 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D96FF58F221440BCCA65A12 /* Theme.swift */; };
+		5876BC82A81FA6C06A988814 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 24CA2F9EACC12CF9ADD9D69D /* Assets.xcassets */; };
+		4B8019EE8641F130F758CE86 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 94F39F655EA4F052A18CF755 /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A8EB0A91EE33F8BE04E0B2D7 /* PinRange.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PinRange.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		24CA2F9EACC12CF9ADD9D69D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		27A6C9D642F8BF75A4202354 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9E6F9AA38B3087B545A623EF /* Ads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ads.swift; sourceTree = "<group>"; };
+		F3EDF9E5FF0C50BB257F9C41 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		FCA400C0CB9AC8376CF33640 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		B35D6CAE6F452A26DCBD4B92 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AF65E985A9280535BA4F59CE /* ExifFov.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExifFov.swift; sourceTree = "<group>"; };
+		D119568A5220374933092F00 /* Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logic.swift; sourceTree = "<group>"; };
+		73CB1354AFB335F5A0CD7CB9 /* MarkerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkerView.swift; sourceTree = "<group>"; };
+		B2FB10A75E45BE50DB6630DE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		E637D271FD2F6E7DC784E801 /* PhotoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStore.swift; sourceTree = "<group>"; };
+		B9A86A26FBFBC9C8E18A1244 /* PinRangeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinRangeApp.swift; sourceTree = "<group>"; };
+		30FE0814957854C250BCE3D7 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		1D96FF58F221440BCCA65A12 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3D1E141A12D89E336D5EE134 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B8019EE8641F130F758CE86 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BD87E21E4078E3262590A4F5 = {
+			isa = PBXGroup;
+			children = (
+				BD5CD504AF477BA953BF99FA /* PinRange */,
+				4EEB99F2A320E30A8E437CD7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4EEB99F2A320E30A8E437CD7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8EB0A91EE33F8BE04E0B2D7 /* PinRange.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BD5CD504AF477BA953BF99FA /* PinRange */ = {
+			isa = PBXGroup;
+			children = (
+				9E6F9AA38B3087B545A623EF /* Ads.swift */,
+				F3EDF9E5FF0C50BB257F9C41 /* AppModel.swift */,
+				FCA400C0CB9AC8376CF33640 /* CameraView.swift */,
+				B35D6CAE6F452A26DCBD4B92 /* ContentView.swift */,
+				AF65E985A9280535BA4F59CE /* ExifFov.swift */,
+				D119568A5220374933092F00 /* Logic.swift */,
+				73CB1354AFB335F5A0CD7CB9 /* MarkerView.swift */,
+				B2FB10A75E45BE50DB6630DE /* Models.swift */,
+				E637D271FD2F6E7DC784E801 /* PhotoStore.swift */,
+				B9A86A26FBFBC9C8E18A1244 /* PinRangeApp.swift */,
+				30FE0814957854C250BCE3D7 /* Strings.swift */,
+				1D96FF58F221440BCCA65A12 /* Theme.swift */,
+				24CA2F9EACC12CF9ADD9D69D /* Assets.xcassets */,
+				27A6C9D642F8BF75A4202354 /* Info.plist */,
+			);
+			path = PinRange;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E6E7CCADA408D4979D9C3BCD /* PinRange */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 08313B0A5ABB8386A673A25D /* Build configuration list for PBXNativeTarget "PinRange" */;
+			buildPhases = (
+				F5E6CEC6452E337894BC7825 /* Sources */,
+				3D1E141A12D89E336D5EE134 /* Frameworks */,
+				95D8D173C2BC4FD12770AA88 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PinRange;
+			packageProductDependencies = (
+				94F39F655EA4F052A18CF755 /* GoogleMobileAds */,
+			);
+			productName = PinRange;
+			productReference = A8EB0A91EE33F8BE04E0B2D7 /* PinRange.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		73F9E5C9D30A061AF2162937 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E6E7CCADA408D4979D9C3BCD = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C968A11EB4E3B2F888DCE9B3 /* Build configuration list for PBXProject "PinRange" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BD87E21E4078E3262590A4F5;
+			packageReferences = (
+				9DEADBB86B9764CCCBF60674 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = 4EEB99F2A320E30A8E437CD7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E6E7CCADA408D4979D9C3BCD /* PinRange */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		95D8D173C2BC4FD12770AA88 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5876BC82A81FA6C06A988814 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F5E6CEC6452E337894BC7825 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3171549882C7483EE3635C96 /* Ads.swift in Sources */,
+				278D457CEA7DE745C70A2E59 /* AppModel.swift in Sources */,
+				AA9408B1DB654288F9997ECA /* CameraView.swift in Sources */,
+				B897A894D2D0A66A569E021B /* ContentView.swift in Sources */,
+				33BCF45180963BF76D9CC343 /* ExifFov.swift in Sources */,
+				208C87BE4A93024E4A0802F7 /* Logic.swift in Sources */,
+				05109027DA804BF6F0DDED25 /* MarkerView.swift in Sources */,
+				3454EC978B8B29D77E4C091F /* Models.swift in Sources */,
+				CCFB1E581B5F113171468ECB /* PhotoStore.swift in Sources */,
+				CE8D00D6568F043E78A1ABA8 /* PinRangeApp.swift in Sources */,
+				19F2B4C0099AE5810F33454A /* Strings.swift in Sources */,
+				224D7F9B93256D2AC4B1DE32 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9424661D7AB935004715C93A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BB6A720E640AC31803EB2E76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		990FC3C758E650D99BDB3FF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PinRange/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hosungna.pinrange;
+				PRODUCT_NAME = PinRange;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA41EF538D5F214FAF9B17F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PinRange/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hosungna.pinrange;
+				PRODUCT_NAME = PinRange;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C968A11EB4E3B2F888DCE9B3 /* Build configuration list for PBXProject "PinRange" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9424661D7AB935004715C93A /* Debug */,
+				BB6A720E640AC31803EB2E76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		08313B0A5ABB8386A673A25D /* Build configuration list for PBXNativeTarget "PinRange" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				990FC3C758E650D99BDB3FF6 /* Debug */,
+				AA41EF538D5F214FAF9B17F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9DEADBB86B9764CCCBF60674 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		94F39F655EA4F052A18CF755 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9DEADBB86B9764CCCBF60674 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 73F9E5C9D30A061AF2162937 /* Project object */;
+}
